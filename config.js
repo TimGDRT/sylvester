@@ -10,10 +10,10 @@
 
 window.SILVESTER_CONFIG = {
   // z. B. "https://abcdefghijkl.supabase.co"
-  supabaseUrl: "",
+  supabaseUrl: "https://lrlcyxgspmepkwvypbxn.supabase.co",
 
   // Der öffentliche "anon" bzw. "publishable" Key (NICHT der service_role/secret Key!)
-  supabaseAnonKey: "",
+  supabaseAnonKey: "sb_publishable_INrL2KIOEKVZitGF_96fVg_nGuzc4VJ",
 
   // Name eurer Party. Wenn du die App nächstes Jahr wieder nutzt,
   // nimm einfach einen neuen Namen, z. B. "silvester-2027".
