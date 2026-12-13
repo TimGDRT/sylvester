@@ -161,10 +161,10 @@ function buildSeed() {
   const add = (id, kind, data) => rows.push({ id, kind, data, updated_at: t });
   add('meta', 'meta', {
     title: 'Silvester 2026',
-    kicker: '31.12.2026 · Silvester unter Freunden',
-    welcome: 'Ein ruhiger Abend mit Raclette, richtig gutem Käse und Freunden. Dazu ein paar Ideen, falls uns danach ist.',
-    principleTitle: 'Alles kann, nichts muss.',
-    principle: 'Fix ist nur das Raclette. Alles andere hier ist ein Angebot. Wenn wir am Ende nur auf der Couch sitzen und quatschen, war der Abend genau richtig. Schlag gern selbst Sachen vor, übernimm etwas oder trag dich beim Einkauf ein.',
+    kicker: '31.12.2026 · Silvester mat dene Beschten',
+    welcome: 'E rouege a chiquen Owend mat Kollegen an Aktivitéiten',
+    principleTitle: 'Alles ka sinn, mee néicht muss.',
+    principle: 'Geplangt ass lo mol just d´Raclette, jideren kann seng Ideen eranschreiwen, sou hu mir een Iwwerbléck, a wëssen wat mir all musse kaafen.',
     countdownTo: '2027-01-01T00:00'
   });
   const A = (id, category, title, description, details, status = 'idee', when = '') =>
